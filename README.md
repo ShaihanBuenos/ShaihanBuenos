@@ -1,10 +1,10 @@
 # Shaihan Buenos
 
-**Software Engineer focused on backend and AI**
+**Software Engineer**
 
-I build backend services and systems that use LLMs.
+Now at ADP Labs, previously at Dell. I go from feature analysis to tested code.
 
-I'm a software engineer at ADP Labs in Porto Alegre, Brazil, where I work on backend services. I'm also the first author of a paper published by IEEE on using LLMs in hypertension care, and I build my own projects, with AI in a spec-driven way: I write the specs, plan the work and review it.
+I'm based in Porto Alegre, Brazil, and my work goes beyond writing code: I analyze features, plan, implement and test. Over my career, I have worked on backend, frontend, mobile and technical leadership. Today I also guide AI agents with specifications and review what they deliver.
 
 **[shaihanbuenos.dev](https://shaihanbuenos.dev)** · [Português](https://shaihanbuenos.dev/pt-br)
 
